@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets &amp; Missions — Kaizeur | Onias Sulpice GOHOUNGO</title>
+  <meta name="description" content="Projets en cybersécurité, architecture réseau, SOC et développement de Onias Sulpice GOHOUNGO (Kaizeur).">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg?v=2">
+</head>
+<body data-page-title="projets">
+
+  <div class="cursor-glow"></div>
+  <div class="particles-container"></div>
+
+  <!-- ═══ TOP HEADER ═══ -->
+  <header class="site-header">
+    <div class="header-floating-actions">
+      <div class="liquid-pill" role="group" aria-label="Theme & Language">
+        <button type="button" id="themeToggle" class="theme-toggle-btn" aria-label="Toggle theme"></button>
+        <span class="pill-sep" aria-hidden="true"></span>
+        <div class="lang-switch">
+          <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+
+      <a href="contact.html" class="contact-floating-btn">
+        <span class="btn-text" data-i18n="nav.contactBtn">Me contacter</span>
+        <span class="contact-floating-arrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ═══ UNIFIED RIGHT-SIDE iPHONE LIQUID GLASS DOCK ═══ -->
+  <nav class="side-nav" aria-label="Navigation principale">
+    <div class="side-nav-capsule">
+      <a href="index.html#hero" class="side-nav-item" aria-label="Accueil">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.home">Accueil</span>
+      </a>
+      <a href="index.html#expertise" class="side-nav-item" aria-label="Expertise">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.skills">Expertise</span>
+      </a>
+      <a href="index.html#vlog" class="side-nav-item" aria-label="Vlog">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.vlog">Vlog</span>
+      </a>
+      <a href="profil.html" class="side-nav-item" aria-label="Profil">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.profile">Profil</span>
+      </a>
+      <a href="profil.html#parcours" class="side-nav-item" aria-label="Parcours">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.journey">Parcours</span>
+      </a>
+      <a href="projets.html" class="side-nav-item active" aria-label="Projets">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.projects">Projets</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ═══ 3D ORBITAL SHOWCASE (Image 2 Inspired) ═══ -->
+  <section class="projects-stage" style="padding-top: 6.5rem;">
+    <div class="orbit-arena">
+      <div class="orbit-center-title">
+        <p class="orbit-center-kicker" data-decrypt data-i18n="projets.kicker">CYBERSÉCURITÉ &amp; CODE</p>
+        <h1 class="orbit-center-heading" data-decrypt data-i18n-html="projets.headingHtml">
+          Des systèmes<br><em>fortifiés sur mesure.</em>
+        </h1>
+      </div>
+
+      <div class="orbit-ring" id="orbitRing">
+        <div class="orbit-card" data-modal-id="proj1">
+          <div class="orbit-card-visual">
+            <span class="orbit-card-badge" data-i18n="projets.o1Badge">Pentest</span>
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <div class="orbit-card-footer">
+            <h4 data-i18n="projets.o1Title">Audit Infrastructure Bancaire</h4>
+            <span>Nmap · Burp Suite · AD</span>
+          </div>
+        </div>
+
+        <div class="orbit-card" data-modal-id="proj2">
+          <div class="orbit-card-visual">
+            <span class="orbit-card-badge" data-i18n="projets.o2Badge">Réseau</span>
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          </div>
+          <div class="orbit-card-footer">
+            <h4 data-i18n="projets.o2Title">Architecture Réseau Résiliente</h4>
+            <span>Fortinet · VLAN · VPN</span>
+          </div>
+        </div>
+
+        <div class="orbit-card" data-modal-id="proj3">
+          <div class="orbit-card-visual">
+            <span class="orbit-card-badge" data-i18n="projets.o3Badge">SOC</span>
+            <svg viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <div class="orbit-card-footer">
+            <h4 data-i18n="projets.o3Title">Centre Opérationnel SOC</h4>
+            <span>Wazuh · ELK · MITRE</span>
+          </div>
+        </div>
+
+        <div class="orbit-card" data-modal-id="proj4">
+          <div class="orbit-card-visual">
+            <span class="orbit-card-badge" data-i18n="projets.o4Badge">Dev &amp; Cyber</span>
+            <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <div class="orbit-card-footer">
+            <h4 data-i18n="projets.o4Title">Suite d'Audit Python CLI</h4>
+            <span>Python · Asyncio · TLS</span>
+          </div>
+        </div>
+
+        <div class="orbit-card" data-modal-id="proj5">
+          <div class="orbit-card-visual">
+            <span class="orbit-card-badge" data-i18n="projets.o5Badge">Cloud</span>
+            <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <div class="orbit-card-footer">
+            <h4 data-i18n="projets.o5Title">Durcissement Cloud &amp; Docker</h4>
+            <span>Docker · WAF · IAM</span>
+          </div>
+        </div>
+
+        <div class="orbit-card" data-modal-id="proj6">
+          <div class="orbit-card-visual">
+            <span class="orbit-card-badge" data-i18n="projets.o6Badge">Forensics</span>
+            <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <div class="orbit-card-footer">
+            <h4 data-i18n="projets.o6Title">Forensics &amp; PKI Interne</h4>
+            <span>Volatility · OpenSSL · PKI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="orbit-controls">
+      <button type="button" class="orbit-ctrl-btn" id="orbitPrev" aria-label="Previous project">←</button>
+      <span class="orbit-hint" data-i18n="projets.hint">Glisser ou cliquer pour explorer</span>
+      <button type="button" class="orbit-ctrl-btn" id="orbitNext" aria-label="Next project">→</button>
+    </div>
+
+    <!-- ═══ CATALOGUE DÉTAILLÉ FILTRABLE ═══ -->
+    <div class="projects-catalog">
+      <div class="project-filters">
+        <button type="button" class="filter-btn active" data-filter="all" data-i18n="projets.filterAll">Tous</button>
+        <button type="button" class="filter-btn" data-filter="pentest" data-i18n="projets.filterPentest">Pentest &amp; Audit</button>
+        <button type="button" class="filter-btn" data-filter="reseau" data-i18n="projets.filterNetwork">Réseau &amp; SOC</button>
+        <button type="button" class="filter-btn" data-filter="dev" data-i18n="projets.filterDev">Développement</button>
+        <button type="button" class="filter-btn" data-filter="cloud" data-i18n="projets.filterCloud">Cloud &amp; Crypto</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="pentest" data-modal-id="proj1">
+          <span class="project-card-category" data-i18n="projets.c1Cat">Pentest</span>
+          <h3 class="project-card-title" data-i18n="projets.c1Title">Audit d'Intrusion — Infrastructure Bancaire</h3>
+          <p class="project-card-desc" data-i18n="projets.c1Desc">Évaluation complète des surfaces internes et web, correction de 23 failles critiques et accompagnement des équipes techniques.</p>
+          <div class="project-card-tags">
+            <span class="project-card-tag">Nmap</span>
+            <span class="project-card-tag">Burp Suite</span>
+            <span class="project-card-tag">OWASP</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="reseau" data-modal-id="proj2">
+          <span class="project-card-category" data-i18n="projets.c2Cat">Réseau</span>
+          <h3 class="project-card-title" data-i18n="projets.c2Title">Architecture Réseau Segmentée</h3>
+          <p class="project-card-desc" data-i18n="projets.c2Desc">Isolation inter-VLAN, pare-feu haute disponibilité et VPN chiffré site-à-site pour protéger les flux critiques.</p>
+          <div class="project-card-tags">
+            <span class="project-card-tag">Fortinet</span>
+            <span class="project-card-tag">pfSense</span>
+            <span class="project-card-tag">WireGuard</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="reseau" data-modal-id="proj3">
+          <span class="project-card-category" data-i18n="projets.c3Cat">SOC / SIEM</span>
+          <h3 class="project-card-title" data-i18n="projets.c3Title">Centre Opérationnel de Sécurité (SOC)</h3>
+          <p class="project-card-desc" data-i18n="projets.c3Desc">Corrélation d'événements, détection proactive des comportements anormaux et réponse automatisée aux incidents.</p>
+          <div class="project-card-tags">
+            <span class="project-card-tag">Wazuh</span>
+            <span class="project-card-tag">ELK Stack</span>
+            <span class="project-card-tag">MITRE ATT&amp;CK</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="dev" data-modal-id="proj4">
+          <span class="project-card-category" data-i18n="projets.c4Cat">Développement</span>
+          <h3 class="project-card-title" data-i18n="projets.c4Title">Suite d'Audit &amp; Hardening Python</h3>
+          <p class="project-card-desc" data-i18n="projets.c4Desc">Automatisation en Python des contrôles de sécurité réseau, certificats TLS et en-têtes HTTP avec export JSON/PDF.</p>
+          <div class="project-card-tags">
+            <span class="project-card-tag">Python</span>
+            <span class="project-card-tag">Asyncio</span>
+            <span class="project-card-tag">CLI</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="cloud" data-modal-id="proj5">
+          <span class="project-card-category" data-i18n="projets.c5Cat">Cloud Security</span>
+          <h3 class="project-card-title" data-i18n="projets.c5Title">Durcissement Cloud &amp; Docker</h3>
+          <p class="project-card-desc" data-i18n="projets.c5Desc">Isolation des conteneurs, reverse-proxy WAF, gestion granulaire des droits IAM et chiffrement des données.</p>
+          <div class="project-card-tags">
+            <span class="project-card-tag">Docker</span>
+            <span class="project-card-tag">Nginx WAF</span>
+            <span class="project-card-tag">IAM</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="cloud" data-modal-id="proj6">
+          <span class="project-card-category" data-i18n="projets.c6Cat">Forensics &amp; PKI</span>
+          <h3 class="project-card-title" data-i18n="projets.c6Title">Investigation Numérique &amp; PKI</h3>
+          <p class="project-card-desc" data-i18n="projets.c6Desc">Analyse forensique de dumps mémoire et déploiement d'une PKI interne pour sécuriser les échanges mTLS.</p>
+          <div class="project-card-tags">
+            <span class="project-card-tag">Volatility</span>
+            <span class="project-card-tag">OpenSSL</span>
+            <span class="project-card-tag">mTLS</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ MODAL ═══ -->
+  <div class="kaizeur-modal" id="kaizeurModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="kaizeur-modal-dialog">
+      <button type="button" class="modal-close" aria-label="Fermer">✕</button>
+      <p class="section-tag" id="modalCat" style="text-align:left; margin-bottom:0.6rem;"></p>
+      <h3 id="modalTitle" style="font-family:var(--font-display); font-size:1.7rem; margin-bottom:1rem;"></h3>
+      <p id="modalBody" style="color:var(--text-muted); line-height:1.8; margin-bottom:1.4rem;"></p>
+      <div id="modalTags" class="project-card-tags"></div>
+    </div>
+  </div>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <p class="footer-text" data-i18n-html="footer">
+      © 2026 Onias Sulpice GOHOUNGO — <span class="kaizeur">Kaizeur</span> · Tous droits réservés
+    </p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

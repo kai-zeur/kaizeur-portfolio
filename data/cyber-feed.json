@@ -1,0 +1,115 @@
+{
+  "updatedAt": 1796752442,
+  "updatedDate": "2026-12-08",
+  "refreshDays": 3.5,
+  "items": [
+    {
+      "id": "trend1",
+      "ep": "TREND #01",
+      "source": "The Hacker News",
+      "published": "2026-12-08",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png",
+      "cat_fr": "Vulnérabilités & Exploits",
+      "cat_en": "Vulnerabilities & Exploits",
+      "title_fr": "5 attaques d'IA de 2026 : que tester sur votre site Web maintenant",
+      "title_en": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "desc_fr": "Les agents TL;DR AI ont effectué un véritable travail opérationnel en 2026. Ils ont analysé les applications, exploité les faiblesses et contribué au vol de données. L'implication humaine variait selon les campagnes. Plusieurs campagnes...",
+      "desc_en": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns...",
+      "tags": [
+        "Zero-Day / CVE",
+        "Blue Team"
+      ]
+    },
+    {
+      "id": "trend2",
+      "ep": "TREND #02",
+      "source": "The Hacker News",
+      "published": "2026-12-08",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png",
+      "cat_fr": "Vulnérabilités & Exploits",
+      "cat_en": "Vulnerabilities & Exploits",
+      "title_fr": "Linux publie plus de 2 300 avis CVE en 2 semaines, y compris une faille de piratage de port TCP vieille de 9 ans",
+      "title_en": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "desc_fr": "Une faille vieille de neuf ans dans le noyau Linux permet à un utilisateur local non privilégié de prendre le contrôle d'un port TCP sur lequel le service d'un autre utilisateur écoute, donc de nouvelles connexions destinées à ce service...",
+      "desc_en": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service...",
+      "tags": [
+        "Zero-Day / CVE",
+        "Linux"
+      ]
+    },
+    {
+      "id": "trend3",
+      "ep": "TREND #03",
+      "source": "The Hacker News",
+      "published": "2026-12-08",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png",
+      "cat_fr": "Actualité Cyber",
+      "cat_en": "Cyber Intel",
+      "title_fr": "Google lance Android 18 bêta 1 avec protections contre les attaques de relais NFC et codec PNG Rust",
+      "title_en": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "desc_fr": "Google a présenté en avant-première la prochaine itération majeure d'Android, décrivant les modifications apportées aux paiements sans contact et à un codec PNG basé sur Rust dans sa bibliothèque graphique Skia 2D. L'un des plus significatifs...",
+      "desc_en": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant...",
+      "tags": [
+        "Threat Intel",
+        "Blue Team"
+      ]
+    },
+    {
+      "id": "trend4",
+      "ep": "TREND #04",
+      "source": "The Hacker News",
+      "published": "2026-12-08",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg",
+      "cat_fr": "Actualité Cyber",
+      "cat_en": "Cyber Intel",
+      "title_fr": "HashiCorp exhorte les utilisateurs à suspendre les mises à niveau automatisées de Terraform et de Vault après une attaque CI",
+      "title_en": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "desc_fr": "HashiCorp a restreint les nouvelles versions de logiciels et a conseillé aux utilisateurs d'éviter temporairement les mises à niveau automatisées de Terraform, Vault et ses autres produits. Cette décision fait suite à une attaque survenue la semaine dernière...",
+      "desc_en": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week...",
+      "tags": [
+        "Threat Intel",
+        "Blue Team"
+      ]
+    },
+    {
+      "id": "trend5",
+      "ep": "TREND #05",
+      "source": "The Hacker News",
+      "published": "2026-12-08",
+      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png",
+      "cat_fr": "Actualité Cyber",
+      "cat_en": "Cyber Intel",
+      "title_fr": "WhatsApp déploie la détection des arnaques sur l'appareil avec un cryptage de bout en bout préservé",
+      "title_en": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "desc_fr": "WhatsApp, propriété de Meta, a commencé à déployer Scam Alert, une fonctionnalité facultative qui avertit les utilisateurs lorsqu'ils reçoivent un message de quelqu'un qui est probablement une arnaque. Scam Alert \"vous avertit lorsqu'un message...",
+      "desc_en": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message...",
+      "tags": [
+        "Threat Intel",
+        "Blue Team"
+      ]
+    },
+    {
+      "id": "trend6",
+      "ep": "TREND #06",
+      "source": "The Hacker News",
+      "published": "2026-12-08",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg",
+      "cat_fr": "Vulnérabilités & Exploits",
+      "cat_en": "Vulnerabilities & Exploits",
+      "title_fr": "CISA met en garde contre les failles critiques de Microsoft Exchange que les pirates exploitent pour cibler les comptes de messagerie",
+      "title_en": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "desc_fr": "L'Agence américaine de cybersécurité et de sécurité des infrastructures (CISA) a ajouté lundi une faille de sécurité critique affectant Microsoft Exchange à son catalogue de vulnérabilités exploitées connues (KEV),...",
+      "desc_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog,...",
+      "tags": [
+        "Zero-Day / CVE",
+        "Blue Team"
+      ]
+    }
+  ]
+}

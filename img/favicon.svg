@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="royalGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2D78C"/>
+      <stop offset="50%" stop-color="#C9A96E"/>
+      <stop offset="100%" stop-color="#9A7638"/>
+    </linearGradient>
+    <linearGradient id="obsidianBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#25201B"/>
+      <stop offset="100%" stop-color="#14110E"/>
+    </linearGradient>
+  </defs>
+  <!-- Dark obsidian medallion with champagne gold rim -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#obsidianBg)" stroke="url(#royalGold)" stroke-width="2.5"/>
+  <!-- Royal 3-point crown -->
+  <path d="M18 20 L21 10 L28 15 L32 8 L36 15 L43 10 L46 20 Z" fill="url(#royalGold)"/>
+  <circle cx="21" cy="9" r="1.6" fill="#F5DF9D"/>
+  <circle cx="32" cy="7" r="1.9" fill="#F5DF9D"/>
+  <circle cx="43" cy="9" r="1.6" fill="#F5DF9D"/>
+  <!-- Bold Royal Serif K -->
+  <text x="32" y="53" text-anchor="middle" fill="url(#royalGold)" font-family="Georgia, 'Times New Roman', serif" font-size="35" font-weight="700">K</text>
+</svg>

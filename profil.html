@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil &amp; Parcours — Kaizeur | Onias Sulpice GOHOUNGO</title>
+  <meta name="description" content="Profil, philosophie et parcours de Onias Sulpice GOHOUNGO (Kaizeur) — Sécurité des systèmes, réseaux et développement.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg?v=2">
+</head>
+<body data-page-title="profil">
+
+  <div class="cursor-glow"></div>
+  <div class="particles-container"></div>
+
+  <!-- ═══ TOP HEADER ═══ -->
+  <header class="site-header">
+    <div class="header-floating-actions">
+      <div class="liquid-pill" role="group" aria-label="Theme & Language">
+        <button type="button" id="themeToggle" class="theme-toggle-btn" aria-label="Toggle theme"></button>
+        <span class="pill-sep" aria-hidden="true"></span>
+        <div class="lang-switch">
+          <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+
+      <a href="contact.html" class="contact-floating-btn">
+        <span class="btn-text" data-i18n="nav.contactBtn">Me contacter</span>
+        <span class="contact-floating-arrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ═══ UNIFIED RIGHT-SIDE iPHONE LIQUID GLASS DOCK ═══ -->
+  <nav class="side-nav" aria-label="Navigation principale">
+    <div class="side-nav-capsule">
+      <a href="index.html#hero" class="side-nav-item" aria-label="Accueil">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.home">Accueil</span>
+      </a>
+      <a href="index.html#expertise" class="side-nav-item" aria-label="Expertise">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.skills">Expertise</span>
+      </a>
+      <a href="index.html#vlog" class="side-nav-item" aria-label="Vlog">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.vlog">Vlog</span>
+      </a>
+      <a href="#profil" class="side-nav-item active" aria-label="Profil">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.profile">Profil</span>
+      </a>
+      <a href="#parcours" class="side-nav-item" aria-label="Parcours">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.journey">Parcours</span>
+      </a>
+      <a href="projets.html" class="side-nav-item" aria-label="Projets">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.projects">Projets</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ═══ PAGE HERO ═══ -->
+  <div class="page-hero">
+    <p class="section-tag" data-decrypt data-i18n="profil.tag">// Profil</p>
+    <h1 class="section-title" data-decrypt data-i18n-html="profil.titleHtml">L'homme derrière le <em>bouclier</em></h1>
+    <div class="section-line"></div>
+  </div>
+
+  <!-- ═══ PROFIL SECTION ═══ -->
+  <section id="profil" class="profil-section reveal-section visible">
+    <div class="about-grid">
+      <div class="about-image-wrapper stagger-child visible">
+        <div class="about-image-frame">
+          <div class="about-avatar-monogram">K</div>
+          <img src="img/kaizeur-profil.jpg" alt="Onias Sulpice GOHOUNGO — Kaizeur" style="width:100%;height:100%;object-fit:cover;object-position:center top;position:absolute;inset:0;z-index:2;" onerror="this.style.display='none'">
+        </div>
+      </div>
+
+      <div class="about-text stagger-child visible">
+        <h3 data-decrypt data-i18n-html="profil.headingHtml">Passionné de <span class="highlight">cybersécurité</span>, réseaux et développement</h3>
+        <p data-i18n-html="profil.p1Html">
+          Je suis <strong>Onias Sulpice GOHOUNGO</strong>, connu sous le pseudo <strong style="color: var(--champagne-dark);">Kaizeur</strong> — inspiré de l'allemand <em>Kaiser</em> qui signifie <em>Empereur</em>. Ce titre incarne ma ligne de conduite : maîtriser chaque couche de l'infrastructure pour garantir une sécurité souveraine.
+        </p>
+        <p data-i18n="profil.p2">
+          Mon approche unit l'offensif et le défensif : audit de vulnérabilités, tests d'intrusion, architecture réseau sécurisée, supervision SOC/SIEM, et développement d'outils ou d'applications robustes. Curieux et polyvalent, je m'investis dans tout ce qui touche à la fiabilité des systèmes numériques.
+        </p>
+
+        <div class="about-stats">
+          <div class="about-stat">
+            <div class="about-stat-number" data-value="50" data-suffix="+">0</div>
+            <div class="about-stat-label" data-i18n="profil.stat1Label">Audits &amp; Labs</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-number" data-value="15" data-suffix="+">0</div>
+            <div class="about-stat-label" data-i18n="profil.stat2Label">Projets &amp; Outils</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-number" data-value="99" data-suffix="%">0</div>
+            <div class="about-stat-label" data-i18n="profil.stat3Label">Résilience visée</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PARCOURS SECTION (Full-Width Horizontal Sinusoidal Wave) ═══ -->
+  <section id="parcours" class="certifications reveal-section">
+    <div class="section-header">
+      <p class="section-tag" data-decrypt data-i18n="profil.journeyTag">// Parcours &amp; Certifications</p>
+      <h2 class="section-title" data-decrypt data-i18n-html="profil.journeyTitleHtml">Formation &amp; <em>reconnaissance</em></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="journey-stage" id="journeyStage">
+      <canvas class="journey-wave-canvas" id="journeyWaveCanvas" aria-hidden="true"></canvas>
+
+      <div class="journey-nodes-track">
+        <button type="button" class="journey-node" data-year="2026" style="--node-offset: -36px;" aria-label="2026">
+          <span class="journey-node-circle">
+            <img src="img/certs/cert-python.jpg" alt="2026 — Python freeCodeCamp">
+          </span>
+          <span class="journey-node-year">2026</span>
+        </button>
+
+        <button type="button" class="journey-node" data-year="2025" style="--node-offset: 42px;" aria-label="2025">
+          <span class="journey-node-circle">
+            <img src="img/certs/cert-rwd.png" alt="2025 — Responsive Web Design">
+          </span>
+          <span class="journey-node-year">2025</span>
+        </button>
+
+        <button type="button" class="journey-node" data-year="2024" style="--node-offset: -24px;" aria-label="2024">
+          <span class="journey-node-circle">
+            <img src="img/certs/cert-2024.svg" alt="2024 — Cryptographie & Pentest">
+          </span>
+          <span class="journey-node-year">2024</span>
+        </button>
+
+        <button type="button" class="journey-node" data-year="2023" style="--node-offset: 30px;" aria-label="2023">
+          <span class="journey-node-circle">
+            <img src="img/certs/cert-2023.svg" alt="2023 — Systèmes & Réseaux">
+          </span>
+          <span class="journey-node-year">2023</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FULLSCREEN EXPANDING CIRCLE PORTAL ═══ -->
+  <div class="journey-portal" id="journeyPortal" role="dialog" aria-modal="true" aria-labelledby="journeyPortalYear">
+    <div class="journey-portal-inner">
+      <div class="journey-portal-topbar">
+        <div>
+          <div class="journey-portal-year" id="journeyPortalYear">2026</div>
+        </div>
+        <button type="button" class="journey-portal-close" id="journeyPortalClose">
+          <span>✕</span>
+          <span data-i18n="profil.portalBack">Fermer</span>
+        </button>
+      </div>
+      <div class="journey-entries" id="journeyEntries"></div>
+    </div>
+  </div>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <p class="footer-text" data-i18n-html="footer">
+      © 2026 Onias Sulpice GOHOUNGO — <span class="kaizeur">Kaizeur</span> · Tous droits réservés
+    </p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

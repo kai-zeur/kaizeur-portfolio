@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaizeur — Onias Sulpice GOHOUNGO | Accueil</title>
+  <meta name="description" content="Portfolio de Onias Sulpice GOHOUNGO (Kaizeur) — Spécialiste en sécurité des systèmes d'information, réseaux, infrastructures et développement.">
+  <meta name="author" content="Onias Sulpice GOHOUNGO">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg?v=2">
+</head>
+<body data-page-title="home">
+
+  <div class="cursor-glow"></div>
+  <div class="particles-container"></div>
+
+  <!-- ═══ PRELOADER (Hash Decryption) ═══ -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader-particles"></div>
+    <div class="preloader-box">
+      <div class="preloader-hash-label" id="preloaderHashStatus">SHA-256 // DECRYPTING CIPHER...</div>
+      <div class="preloader-text" id="preloaderTitle">0x9F4A7C</div>
+      <div class="preloader-subtitle" id="preloaderSubtitle">•••••••••••••••••••••••••</div>
+      <div class="preloader-progress-wrap">
+        <div class="preloader-progress-meta">
+          <span>DECRYPTION_STREAM</span>
+          <span id="preloaderPct">000%</span>
+        </div>
+        <div class="preloader-progress-track">
+          <div class="preloader-progress-fill" id="preloaderProgressFill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ TOP HEADER (2 Floating Top-Right Buttons) ═══ -->
+  <header class="site-header">
+    <div class="header-floating-actions">
+      <div class="liquid-pill" role="group" aria-label="Theme & Language">
+        <button type="button" id="themeToggle" class="theme-toggle-btn" aria-label="Toggle theme"></button>
+        <span class="pill-sep" aria-hidden="true"></span>
+        <div class="lang-switch">
+          <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+
+      <a href="contact.html" class="contact-floating-btn">
+        <span class="btn-text" data-i18n="nav.contactBtn">Me contacter</span>
+        <span class="contact-floating-arrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ═══ UNIFIED RIGHT-SIDE iPHONE LIQUID GLASS DOCK ═══ -->
+  <nav class="side-nav" aria-label="Navigation principale">
+    <div class="side-nav-capsule">
+      <a href="index.html#hero" class="side-nav-item active" aria-label="Accueil">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.home">Accueil</span>
+      </a>
+      <a href="index.html#expertise" class="side-nav-item" aria-label="Expertise">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.skills">Expertise</span>
+      </a>
+      <a href="index.html#vlog" class="side-nav-item" aria-label="Vlog">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.vlog">Vlog</span>
+      </a>
+      <a href="profil.html" class="side-nav-item" aria-label="Profil">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.profile">Profil</span>
+      </a>
+      <a href="profil.html#parcours" class="side-nav-item" aria-label="Parcours">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.journey">Parcours</span>
+      </a>
+      <a href="projets.html" class="side-nav-item" aria-label="Projets">
+        <span class="side-nav-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </span>
+        <span class="side-nav-label" data-i18n="nav.projects">Projets</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO SECTION ═══ -->
+  <section id="hero" class="hero">
+    <div class="hero-photo-backdrop">
+      <div class="hero-photo-ambient"></div>
+      <img src="img/kaizeur-hero.jpg" alt="Onias Sulpice GOHOUNGO — Kaizeur" class="hero-photo-img" onerror="this.style.display='none'">
+      <div class="hero-photo-fade"></div>
+    </div>
+    <div class="hero-grid"></div>
+    <div class="matrix-rain"></div>
+
+    <div class="hero-content">
+      <h1 class="hero-name" data-decrypt>
+        Onias Sulpice<span class="surname">GOHOUNGO</span>
+      </h1>
+
+      <div class="hero-gold-rule" aria-hidden="true"></div>
+
+      <p class="hero-pseudo" data-decrypt data-i18n-html="home.pseudoHtml">
+        <span class="kaizeur">Kaizeur</span> l'Empereur du Cyberespace
+      </p>
+
+      <p class="hero-description" data-decrypt data-i18n="home.heroDesc">
+        Spécialiste en sécurité des systèmes d'information, réseaux et infrastructures — j'audite, je protège et je fortifie les architectures numériques. Développeur et touche-à-tout passionné, je conçois aussi des solutions sur mesure à la croisée du code et de la cyberdéfense.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="projets.html" class="btn btn-primary">
+          <span data-i18n="home.ctaProjects">Explorer mes projets</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+        </a>
+        <a href="profil.html" class="btn btn-outline">
+          <span data-i18n="home.ctaProfile">Découvrir mon profil</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EXPERTISE SECTION (on Accueil) ═══ -->
+  <section id="expertise" class="expertise reveal-section">
+    <div class="expertise-bg-shapes">
+      <div class="expertise-bg-shape" style="width:300px;height:300px;top:10%;left:-5%;animation-delay:0s;"></div>
+      <div class="expertise-bg-shape" style="width:200px;height:200px;bottom:15%;right:-3%;animation-delay:5s;"></div>
+    </div>
+
+    <div class="section-header">
+      <p class="section-tag" data-decrypt data-i18n="home.expTag">// Expertise</p>
+      <h2 class="section-title" data-decrypt data-i18n-html="home.expTitleHtml">Domaines de <em>compétence</em></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="expertise-grid">
+      <div class="expertise-card stagger-child">
+        <div class="expertise-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <h4 data-i18n="home.exp1Title">Pentest &amp; Audit de Sécurité</h4>
+        <p data-i18n="home.exp1Desc">Tests d'intrusion réseau, web et applicatif. Détection de failles critiques et plan de remédiation selon OWASP et PTES.</p>
+        <div class="expertise-tags">
+          <span class="expertise-tag">Nmap</span>
+          <span class="expertise-tag">Burp Suite</span>
+          <span class="expertise-tag">Metasploit</span>
+          <span class="expertise-tag">OWASP</span>
+        </div>
+      </div>
+
+      <div class="expertise-card stagger-child">
+        <div class="expertise-card-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+        </div>
+        <h4 data-i18n="home.exp2Title">Architecture &amp; Sécurité Réseau</h4>
+        <p data-i18n="home.exp2Desc">Conception d'infrastructures résilientes : routage avancé, segmentation VLAN, pare-feu, VPN IPsec/WireGuard et analyse de trames.</p>
+        <div class="expertise-tags">
+          <span class="expertise-tag">Cisco</span>
+          <span class="expertise-tag">Fortinet</span>
+          <span class="expertise-tag">pfSense</span>
+          <span class="expertise-tag">Wireshark</span>
+        </div>
+      </div>
+
+      <div class="expertise-card stagger-child">
+        <div class="expertise-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h4 data-i18n="home.exp3Title">SOC, SIEM &amp; Réponse aux Incidents</h4>
+        <p data-i18n="home.exp3Desc">Supervision temps réel, corrélation de logs, Threat Hunting (MITRE ATT&amp;CK) et analyse forensique post-incident.</p>
+        <div class="expertise-tags">
+          <span class="expertise-tag">Splunk</span>
+          <span class="expertise-tag">ELK / Wazuh</span>
+          <span class="expertise-tag">MITRE ATT&amp;CK</span>
+          <span class="expertise-tag">Volatility</span>
+        </div>
+      </div>
+
+      <div class="expertise-card stagger-child">
+        <div class="expertise-card-icon">
+          <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h4 data-i18n="home.exp4Title">Développement &amp; Outils Cyber</h4>
+        <p data-i18n="home.exp4Desc">Développement web et applicatif sécurisé, automatisation d'audits en Python, scripts système et outils CLI sur mesure.</p>
+        <div class="expertise-tags">
+          <span class="expertise-tag">Python</span>
+          <span class="expertise-tag">Bash</span>
+          <span class="expertise-tag">JavaScript</span>
+          <span class="expertise-tag">Linux</span>
+        </div>
+      </div>
+
+      <div class="expertise-card stagger-child">
+        <div class="expertise-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <h4 data-i18n="home.exp5Title">Sécurité Cloud &amp; DevSecOps</h4>
+        <p data-i18n="home.exp5Desc">Durcissement de serveurs, conteneurs et pipelines CI/CD. Contrôle des accès IAM et défense périmétrique.</p>
+        <div class="expertise-tags">
+          <span class="expertise-tag">Docker</span>
+          <span class="expertise-tag">AWS</span>
+          <span class="expertise-tag">Nginx</span>
+          <span class="expertise-tag">CI/CD</span>
+        </div>
+      </div>
+
+      <div class="expertise-card stagger-child">
+        <div class="expertise-card-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h4 data-i18n="home.exp6Title">Cryptographie &amp; Gouvernance</h4>
+        <p data-i18n="home.exp6Desc">Gestion des identités (IAM), PKI, chiffrement fort, conformité ISO 27001 / RGPD et sensibilisation aux risques cyber.</p>
+        <div class="expertise-tags">
+          <span class="expertise-tag">PKI / TLS</span>
+          <span class="expertise-tag">Zero Trust</span>
+          <span class="expertise-tag">ISO 27001</span>
+          <span class="expertise-tag">EBIOS RM</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ VLOG DE LA SÉCURITÉ INFORMATIQUE (6 Viral Cyber Stories) ═══ -->
+  <section id="vlog" class="vlog-section reveal-section">
+    <div class="section-header">
+      <p class="section-tag" data-decrypt data-i18n="home.vlogTag">// Vlog &amp; Veille Cybersécurité</p>
+      <h2 class="section-title" data-decrypt data-i18n-html="home.vlogTitleHtml">Tendances du <em>Cyberespace</em></h2>
+      <div class="section-line"></div>
+      <p class="vlog-meta-badge" id="vlogMetaBadge" data-i18n="home.vlogAutoBadge">Flux viral · actualisé tous les 3–4 jours</p>
+    </div>
+
+    <div class="vlog-grid" id="vlogGrid"></div>
+  </section>
+
+  <!-- ═══ MODAL ═══ -->
+  <div class="kaizeur-modal" id="kaizeurModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="kaizeur-modal-dialog">
+      <button type="button" class="modal-close" aria-label="Fermer">✕</button>
+      <p class="section-tag" id="modalCat" style="text-align:left; margin-bottom:0.6rem;"></p>
+      <h3 id="modalTitle" style="font-family:var(--font-display); font-size:1.7rem; margin-bottom:1rem;"></h3>
+      <p id="modalBody" style="color:var(--text-muted); line-height:1.8; margin-bottom:1.4rem;"></p>
+      <div id="modalTags" class="project-card-tags" style="margin-bottom:1.4rem;"></div>
+      <a id="modalLink" href="#" target="_blank" rel="noopener" class="btn btn-primary" style="display:none;">
+        <span data-i18n="home.vlogReadSource">Lire l'article source</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <p class="footer-text" data-i18n-html="footer">
+      © 2026 Onias Sulpice GOHOUNGO — <span class="kaizeur">Kaizeur</span> · Tous droits réservés
+    </p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
